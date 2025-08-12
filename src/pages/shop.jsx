@@ -42,7 +42,7 @@ function Shop(){
        {
            filterData.length >0 ? filterData.map((item) => {
                return (
-                   <Product image={item.image} name={item.title} price={item.price}/>
+                   <Product product={item}/>
                 )
             })
             :
