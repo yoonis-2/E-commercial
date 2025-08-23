@@ -49,6 +49,7 @@ function Shop(){
             <p className="font-bold text-4xl ml-[45%]">There's no data</p>
         }
         </div>
+       
     </div>
 }
 
